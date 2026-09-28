@@ -5,6 +5,7 @@ des sites web et différents projets logiciels.
 
 **Je recherche un stage de 10 à 12 semaines**, du 19 avril au 25 juin 2027
 (prolongeable jusqu'au 9 juillet), de préférence en développement web.
+Idéalement à Grenoble, mais je peux aussi me déplacer dans les environs.
 
 🌐 **Portfolio : [damien-aravena.fr](https://damien-aravena.fr)**
 
